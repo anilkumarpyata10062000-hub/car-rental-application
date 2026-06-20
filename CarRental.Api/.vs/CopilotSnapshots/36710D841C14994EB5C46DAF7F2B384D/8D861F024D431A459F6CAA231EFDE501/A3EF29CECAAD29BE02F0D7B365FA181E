@@ -1,0 +1,73 @@
+﻿using CarRental.Api.Providers;
+using CarRental.Api.Services;
+using CarRental.Api.Endpoints;
+
+// Sanitize ASPNETCORE_URLS early so Kestrel reads a valid URL/scheme
+var urlsFromEnv = System.Environment.GetEnvironmentVariable("ASPNETCORE_URLS");
+if (!string.IsNullOrEmpty(urlsFromEnv) && urlsFromEnv.Contains("]("))
+{
+    var start = urlsFromEnv.IndexOf("](");
+    var end = urlsFromEnv.IndexOf(")", start);
+    if (start >= 0 && end > start)
+    {
+        var extracted = urlsFromEnv.Substring(start + 2, end - (start + 2));
+        System.Environment.SetEnvironmentVariable("ASPNETCORE_URLS", extracted);
+    }
+}
+
+var builder = WebApplication.CreateBuilder(args);
+
+builder.Services.AddEndpointsApiExplorer();
+builder.Services.AddSwaggerGen();
+
+builder.Services.AddCors(options =>
+{
+    options.AddDefaultPolicy(policy =>
+    {
+        policy.WithOrigins("http://localhost:5173", "http://localhost:3000")
+              .AllowAnyHeader()
+              .AllowAnyMethod();
+    });
+});
+
+// Register providers — add new providers here only
+builder.Services.AddSingleton<ICarRentalProvider, PremiumDriveProvider>();
+builder.Services.AddSingleton<ICarRentalProvider, BudgetWheelsProvider>();
+builder.Services.AddSingleton<ICarRentalProvider, RoadRunnerProvider>();
+
+// Core services
+builder.Services.AddSingleton<CarSearchService>();
+builder.Services.AddSingleton<BookingService>();
+builder.Services.AddSingleton<DocumentValidationService>();
+
+var app = builder.Build();
+
+// Sanitize ASPNETCORE_URLS if it contains a markdown-style link (e.g. "[localhost](http://localhost:5150)")
+var urlsFromEnv = System.Environment.GetEnvironmentVariable("ASPNETCORE_URLS");
+if (!System.String.IsNullOrEmpty(urlsFromEnv) && urlsFromEnv.Contains("]("))
+{
+    // Extract the URL inside the parentheses and overwrite the environment variable so Kestrel can parse it
+    var start = urlsFromEnv.IndexOf("](");
+    var end = urlsFromEnv.IndexOf(")", start);
+    if (start >= 0 && end > start)
+    {
+        var extracted = urlsFromEnv.Substring(start + 2, end - (start + 2));
+        System.Environment.SetEnvironmentVariable("ASPNETCORE_URLS", extracted);
+    }
+}
+
+if (app.Environment.IsDevelopment())
+{
+    app.UseSwagger();
+    app.UseSwaggerUI();
+}
+
+app.UseCors();
+
+// Register endpoints
+app.MapCarEndpoints();
+
+app.Run();
+
+// Make Program accessible to integration tests
+public partial class Program { }

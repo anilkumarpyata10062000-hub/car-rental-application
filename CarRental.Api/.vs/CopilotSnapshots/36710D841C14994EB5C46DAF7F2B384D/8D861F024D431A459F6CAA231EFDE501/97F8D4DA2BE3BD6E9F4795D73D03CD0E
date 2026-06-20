@@ -1,0 +1,44 @@
+﻿using CarRental.Api.Models;
+using CarRental.Api.Services;
+using Microsoft.AspNetCore.Mvc;
+
+namespace CarRental.Api.Controllers;
+
+[ApiController]
+[Route("cars")]
+public class CarRentalController : ControllerBase
+{
+    private readonly CarSearchService _carSearch;
+    private readonly BookingService _booking;
+    private readonly LocationRegistry _locations;
+
+    public CarRentalController(CarSearchService carSearch, BookingService booking, LocationRegistry locations)
+    {
+        _carSearch = carSearch;
+        _booking = booking;
+        _locations = locations;
+    }
+
+    [HttpGet("locations")]
+    public IActionResult GetLocations()
+    {
+        var items = _locations.GetAll();
+        if (items == null)
+            return NotFound();
+        return Ok(items);
+    }
+
+    [HttpGet("search")]
+    public IActionResult Search([FromQuery] SearchQuery query)
+    {
+        var result = _carSearch.Search(query);
+        return Ok(result);
+    }
+
+    [HttpPost("book")]
+    public IActionResult Book([FromBody] BookingRequest request)
+    {
+        var confirmation = _booking.Book(request);
+        return Ok(confirmation);
+    }
+}

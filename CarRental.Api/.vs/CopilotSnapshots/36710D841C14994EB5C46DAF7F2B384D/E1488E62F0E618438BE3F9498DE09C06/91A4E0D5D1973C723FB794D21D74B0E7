@@ -1,0 +1,88 @@
+﻿using CarRental.Api.Models;
+using CarRental.Api.Services;
+
+namespace CarRental.Api.Endpoints;
+
+public static class CarRentalController
+{
+    public static void MapCarEndpoints(this WebApplication app)
+    {
+        var group = app.MapGroup("/cars").WithTags("Cars");
+
+        group.MapGet("/search", SearchCars);
+        group.MapPost("/book", BookCar);
+        group.MapGet("/booking/{reference}", GetBooking);
+        group.MapGet("/locations", GetLocations);
+    }
+
+    private static async Task<IResult> SearchCars(
+        string? pickup,
+        string? from,
+        string? to,
+        string? category,
+        CarSearchService searchService)
+    {
+        // Validate required parameters
+        if (string.IsNullOrWhiteSpace(pickup))
+            return Results.BadRequest("'pickup' parameter is required.");
+
+        if (string.IsNullOrWhiteSpace(from))
+            return Results.BadRequest("'from' parameter is required.");
+
+        if (string.IsNullOrWhiteSpace(to))
+            return Results.BadRequest("'to' parameter is required.");
+
+        if (!DateOnly.TryParse(from, out var fromDate))
+            return Results.BadRequest("'from' must be a valid date (YYYY-MM-DD).");
+
+        if (!DateOnly.TryParse(to, out var toDate))
+            return Results.BadRequest("'to' must be a valid date (YYYY-MM-DD).");
+
+        if (toDate <= fromDate)
+            return Results.BadRequest("'to' must be after 'from'.");
+
+        VehicleCategory? categoryEnum = null;
+        if (!string.IsNullOrWhiteSpace(category))
+        {
+            if (!Enum.TryParse<VehicleCategory>(category, ignoreCase: true, out var parsedCategory))
+                return Results.BadRequest($"Invalid category '{category}'. Valid values: Economy, Compact, SUV, Minivan.");
+            categoryEnum = parsedCategory;
+        }
+
+        var results = await searchService.SearchAllAsync(pickup, fromDate, toDate, categoryEnum);
+        return Results.Ok(results.OrderBy(r => r.TotalPrice));
+    }
+
+    private static async Task<IResult> BookCar(
+        BookingRequest request,
+        BookingService bookingService,
+        DocumentValidationService documentValidationService)
+    {
+        // Server-side document validation
+        var validation = documentValidationService.Validate(request.PickupLocation, request.DocumentType);
+        if (!validation.IsValid)
+        {
+            return Results.UnprocessableEntity(new { error = validation.ErrorMessage });
+        }
+
+        var confirmation = await bookingService.BookAsync(request);
+        return Results.Ok(confirmation);
+    }
+
+    private static IResult GetBooking(string reference, BookingService bookingService)
+    {
+        var booking = bookingService.GetBooking(reference);
+        return booking is not null
+            ? Results.Ok(booking)
+            : Results.NotFound(new { error = $"Booking '{reference}' not found." });
+    }
+
+    private static IResult GetLocations()
+    {
+        return Results.Ok(new
+        {
+            domestic = LocationRegistry.DomesticLocations.OrderBy(l => l),
+            international = LocationRegistry.InternationalLocations.OrderBy(l => l)
+        });
+    }
+}

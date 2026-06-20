@@ -1,0 +1,156 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\submissions-AnilReddy-usecase-001\\CarRental.Api\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7AFC8D16-1CF2-FFDA-B690-21C1D3591C81}|CarRental.Api\\CarRental.Api.csproj|c:\\submissions-anilreddy-usecase-001\\carrental.api\\carrental.api\\models\\enums.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7AFC8D16-1CF2-FFDA-B690-21C1D3591C81}|CarRental.Api\\CarRental.Api.csproj|solutionrelative:carrental.api\\models\\enums.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7AFC8D16-1CF2-FFDA-B690-21C1D3591C81}|CarRental.Api\\CarRental.Api.csproj|c:\\submissions-anilreddy-usecase-001\\carrental.api\\carrental.api\\controllers\\carrentalcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7AFC8D16-1CF2-FFDA-B690-21C1D3591C81}|CarRental.Api\\CarRental.Api.csproj|solutionrelative:carrental.api\\controllers\\carrentalcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7AFC8D16-1CF2-FFDA-B690-21C1D3591C81}|CarRental.Api\\CarRental.Api.csproj|c:\\submissions-anilreddy-usecase-001\\carrental.api\\carrental.api\\services\\locationregistry.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7AFC8D16-1CF2-FFDA-B690-21C1D3591C81}|CarRental.Api\\CarRental.Api.csproj|solutionrelative:carrental.api\\services\\locationregistry.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7AFC8D16-1CF2-FFDA-B690-21C1D3591C81}|CarRental.Api\\CarRental.Api.csproj|c:\\submissions-anilreddy-usecase-001\\carrental.api\\carrental.api\\providers\\roadrunnerprovider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7AFC8D16-1CF2-FFDA-B690-21C1D3591C81}|CarRental.Api\\CarRental.Api.csproj|solutionrelative:carrental.api\\providers\\roadrunnerprovider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7AFC8D16-1CF2-FFDA-B690-21C1D3591C81}|CarRental.Api\\CarRental.Api.csproj|c:\\submissions-anilreddy-usecase-001\\carrental.api\\carrental.api\\providers\\premiumdriveprovider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7AFC8D16-1CF2-FFDA-B690-21C1D3591C81}|CarRental.Api\\CarRental.Api.csproj|solutionrelative:carrental.api\\providers\\premiumdriveprovider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7AFC8D16-1CF2-FFDA-B690-21C1D3591C81}|CarRental.Api\\CarRental.Api.csproj|c:\\submissions-anilreddy-usecase-001\\carrental.api\\carrental.api\\providers\\budgetwheelsprovider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7AFC8D16-1CF2-FFDA-B690-21C1D3591C81}|CarRental.Api\\CarRental.Api.csproj|solutionrelative:carrental.api\\providers\\budgetwheelsprovider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7AFC8D16-1CF2-FFDA-B690-21C1D3591C81}|CarRental.Api\\CarRental.Api.csproj|c:\\submissions-anilreddy-usecase-001\\carrental.api\\carrental.api\\providers\\icarrentalprovider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7AFC8D16-1CF2-FFDA-B690-21C1D3591C81}|CarRental.Api\\CarRental.Api.csproj|solutionrelative:carrental.api\\providers\\icarrentalprovider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7AFC8D16-1CF2-FFDA-B690-21C1D3591C81}|CarRental.Api\\CarRental.Api.csproj|c:\\submissions-anilreddy-usecase-001\\carrental.api\\carrental.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7AFC8D16-1CF2-FFDA-B690-21C1D3591C81}|CarRental.Api\\CarRental.Api.csproj|solutionrelative:carrental.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Enums.cs",
+              "DocumentMoniker": "C:\\submissions-AnilReddy-usecase-001\\CarRental.Api\\CarRental.Api\\Models\\Enums.cs",
+              "RelativeDocumentMoniker": "CarRental.Api\\Models\\Enums.cs",
+              "ToolTip": "C:\\submissions-AnilReddy-usecase-001\\CarRental.Api\\CarRental.Api\\Models\\Enums.cs",
+              "RelativeToolTip": "CarRental.Api\\Models\\Enums.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-20T17:07:54.708Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "RoadRunnerProvider.cs",
+              "DocumentMoniker": "C:\\submissions-AnilReddy-usecase-001\\CarRental.Api\\CarRental.Api\\Providers\\RoadRunnerProvider.cs",
+              "RelativeDocumentMoniker": "CarRental.Api\\Providers\\RoadRunnerProvider.cs",
+              "ToolTip": "C:\\submissions-AnilReddy-usecase-001\\CarRental.Api\\CarRental.Api\\Providers\\RoadRunnerProvider.cs",
+              "RelativeToolTip": "CarRental.Api\\Providers\\RoadRunnerProvider.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAUAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-20T15:39:18.14Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "PremiumDriveProvider.cs",
+              "DocumentMoniker": "C:\\submissions-AnilReddy-usecase-001\\CarRental.Api\\CarRental.Api\\Providers\\PremiumDriveProvider.cs",
+              "RelativeDocumentMoniker": "CarRental.Api\\Providers\\PremiumDriveProvider.cs",
+              "ToolTip": "C:\\submissions-AnilReddy-usecase-001\\CarRental.Api\\CarRental.Api\\Providers\\PremiumDriveProvider.cs",
+              "RelativeToolTip": "CarRental.Api\\Providers\\PremiumDriveProvider.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAoAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-20T15:39:03.487Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CarRentalController.cs",
+              "DocumentMoniker": "C:\\submissions-AnilReddy-usecase-001\\CarRental.Api\\CarRental.Api\\Controllers\\CarRentalController.cs",
+              "RelativeDocumentMoniker": "CarRental.Api\\Controllers\\CarRentalController.cs",
+              "ToolTip": "C:\\submissions-AnilReddy-usecase-001\\CarRental.Api\\CarRental.Api\\Controllers\\CarRentalController.cs",
+              "RelativeToolTip": "CarRental.Api\\Controllers\\CarRentalController.cs",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAcwDQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-20T14:05:47.082Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "LocationRegistry.cs",
+              "DocumentMoniker": "C:\\submissions-AnilReddy-usecase-001\\CarRental.Api\\CarRental.Api\\Services\\LocationRegistry.cs",
+              "RelativeDocumentMoniker": "CarRental.Api\\Services\\LocationRegistry.cs",
+              "ToolTip": "C:\\submissions-AnilReddy-usecase-001\\CarRental.Api\\CarRental.Api\\Services\\LocationRegistry.cs",
+              "RelativeToolTip": "CarRental.Api\\Services\\LocationRegistry.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-20T14:10:04.695Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "BudgetWheelsProvider.cs",
+              "DocumentMoniker": "C:\\submissions-AnilReddy-usecase-001\\CarRental.Api\\CarRental.Api\\Providers\\BudgetWheelsProvider.cs",
+              "RelativeDocumentMoniker": "CarRental.Api\\Providers\\BudgetWheelsProvider.cs",
+              "ToolTip": "C:\\submissions-AnilReddy-usecase-001\\CarRental.Api\\CarRental.Api\\Providers\\BudgetWheelsProvider.cs",
+              "RelativeToolTip": "CarRental.Api\\Providers\\BudgetWheelsProvider.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-20T15:38:46.245Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ICarRentalProvider.cs",
+              "DocumentMoniker": "C:\\submissions-AnilReddy-usecase-001\\CarRental.Api\\CarRental.Api\\Providers\\ICarRentalProvider.cs",
+              "RelativeDocumentMoniker": "CarRental.Api\\Providers\\ICarRentalProvider.cs",
+              "ToolTip": "C:\\submissions-AnilReddy-usecase-001\\CarRental.Api\\CarRental.Api\\Providers\\ICarRentalProvider.cs",
+              "RelativeToolTip": "CarRental.Api\\Providers\\ICarRentalProvider.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-20T15:39:37.945Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\submissions-AnilReddy-usecase-001\\CarRental.Api\\CarRental.Api\\Program.cs",
+              "RelativeDocumentMoniker": "CarRental.Api\\Program.cs",
+              "ToolTip": "C:\\submissions-AnilReddy-usecase-001\\CarRental.Api\\CarRental.Api\\Program.cs",
+              "RelativeToolTip": "CarRental.Api\\Program.cs",
+              "ViewState": "AgIAACYAAAAAAAAAAAAewBkAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-20T14:03:54.42Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
